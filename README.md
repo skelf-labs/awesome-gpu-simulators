@@ -23,6 +23,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [gem5](https://github.com/gem5/gem5) - Modular computer-system simulator whose GPU model runs AMD GCN3 and Vega code alongside the CPU and memory system.
 - [GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim_distribution) - Cycle-level simulator of NVIDIA-style GPUs that runs unmodified CUDA and OpenCL applications.
 - [MGPUSim](https://github.com/sarchlab/mgpusim) - Parallel simulator of AMD GPUs written in Go, designed for multi-GPU systems.
+- [SST Elements](https://github.com/sstsimulator/sst-elements) - Component library for the Structural Simulation Toolkit, including the Balar GPU model.
 
 ## Performance models and system simulators
 
