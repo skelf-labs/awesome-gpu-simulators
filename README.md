@@ -27,6 +27,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Performance models and system simulators
 
 - [ASTRA-sim](https://github.com/astra-sim/astra-sim) - Simulator of distributed training systems that models compute, collective communication and hierarchical networks.
+- [GenZ](https://github.com/astra-sim/GenZ-LLM-Analyzer) - Analytical model of LLM inference latency and throughput across hardware platforms.
 - [LLMCompass](https://github.com/PrincetonUniversity/LLMCompass) - Hardware evaluation framework that estimates the latency, area and cost of LLM inference on candidate accelerator designs.
 - [LLMServingSim](https://github.com/casys-kaist/LLMServingSim) - Simulator of LLM serving infrastructure, including heterogeneous and disaggregated deployments.
 - [SimAI](https://github.com/aliyun/SimAI) - Simulator of large-model training on GPU clusters, covering the framework, collective communication and network layers.
