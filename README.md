@@ -19,6 +19,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Cycle-level simulators
 
 - [Accel-Sim](https://github.com/accel-sim/accel-sim-framework) - Simulation framework for modern NVIDIA GPUs that drives GPGPU-Sim with traces or PTX and is validated against real hardware.
+- [Akita](https://github.com/sarchlab/akita) - Go simulation engine for architecture models such as MGPUSim.
 - [gem5](https://github.com/gem5/gem5) - Modular computer-system simulator whose GPU model runs AMD GCN3 and Vega code alongside the CPU and memory system.
 - [GPGPU-Sim](https://github.com/gpgpu-sim/gpgpu-sim_distribution) - Cycle-level simulator of NVIDIA-style GPUs that runs unmodified CUDA and OpenCL applications.
 - [MGPUSim](https://github.com/sarchlab/mgpusim) - Parallel simulator of AMD GPUs written in Go, designed for multi-GPU systems.
